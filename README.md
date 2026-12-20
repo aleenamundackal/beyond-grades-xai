@@ -375,7 +375,7 @@ Open the local URL printed in the terminal, usually:
 
 - **GitHub:** [GitHub](https://github.com/aleenamundackal/beyond-grades-xai)
 - **LinkedIn:** [LinkedIn](https://www.linkedin.com/in/aleena-paulose-b6319031b/)
-- **Email:** [Contact Me](mailto\:aleenapaulose2002@gmail.com)
+- **Email:** [aleenapaulose2002@gmail.com](mailto\:aleenapaulose2002@gmail.com)
 
 ---
 
